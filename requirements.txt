@@ -1,0 +1,5 @@
+streamlit>=1.31
+requests>=2.31
+google-genai>=1.0
+groq>=0.9
+huggingface_hub>=0.23
